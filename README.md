@@ -14,6 +14,7 @@ Please note, this repository is a community-driven project and may not list all 
 
 🌟 If you enjoy this content, consider following me: [@fr0gger_](https://x.com/fr0gger_) 
 
+- [Evolving Profile](https://github.com/ccygod/evolving-profile) - 100% local-first AI Memory OS & MCP control plane (MIT, 0 bytes to cloud) for Claude Code, Codex, Antigravity & MCP: 5D conditional preferences with hard guardrails/exceptions, 3-layer scenario summaries, bi-temporal entity graph, tiered Recall (164ms)/Research, independent Agent process memory & 0.5s live Prompt Journey trace graph (94.6% PersonaMem-32K).
 ## Basic Guidelines
 There is some specific keywords that trigger some actions from GPTS; here are some of them to maximize their use:
 * "Retrieve": used to retrieve some information available in the knowledge.
